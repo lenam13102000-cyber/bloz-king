@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b18">
+<title>BLOX KING | Cày thuê & Trái vĩnh viễn</title>
+<style>
+:root{--bg:#080b18;--panel:#121b31;--panel2:#182541;--line:#2b3b60;--blue:#36c8ff;--red:#ff426b;--white:#f7f9ff;--muted:#aab7d3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,#17345b 0,transparent 35%),var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#080b18ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{max-width:1080px;margin:auto;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.logo{font-size:21px;font-weight:1000;letter-spacing:2px}.logo span{color:var(--blue)}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:14px}nav a:hover{color:var(--blue)}
+main{max-width:1080px;margin:auto;padding:25px 18px 65px}
+.hero{padding:48px 24px;border:1px solid #36c8ff66;border-radius:23px;background:linear-gradient(125deg,#142746,#11172c 65%,#28172e);position:relative;overflow:hidden}
+.hero:after{content:"👑";position:absolute;right:35px;top:22px;font-size:100px;opacity:.13}
+.tag{display:inline-block;color:var(--blue);border:1px solid #36c8ff77;padding:7px 12px;border-radius:30px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(38px,8vw,64px);line-height:1;margin:18px 0 12px;letter-spacing:-2px}h1 span{color:var(--blue);text-shadow:0 0 22px #36c8ff66}
+p{color:var(--muted);line-height:1.65}.hero p{max-width:590px}
+.btn{display:inline-block;border:0;border-radius:10px;padding:12px 17px;background:linear-gradient(90deg,var(--blue),#7192ff);color:#07101c;font-weight:800;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;border:1px solid var(--line);color:var(--white)}
+.section{margin-top:38px}.section-head{margin-bottom:16px}.section-head h2{font-size:26px;margin:0 0 6px}.section-head p{margin:0;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{padding:18px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(155deg,var(--panel2),var(--panel))}
+.card h3{margin:0 0 12px;font-size:18px}.item{padding:13px 0;border-top:1px solid #2b3b6077}
+.item-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.item-name{font-weight:700}.price{color:var(--blue);font-weight:900;white-space:nowrap}
+.item .btn{width:100%;margin-top:10px;padding:10px}.fruit-card{border-color:#ff426b88}.fruit-card h3{color:#ff8ca5}
+.small{font-size:12px;color:var(--muted)}.contact{padding:22px;border:1px solid #36c8ff66;border-radius:18px;background:linear-gradient(120deg,#12243b,#1d172e)}
+footer{text-align:center;padding:24px;color:#8290ae;border-top:1px solid var(--line);font-size:13px}
+.modal{display:none;position:fixed;inset:0;z-index:20;background:#000b;padding:18px;overflow:auto;align-items:center;justify-content:center}.modal.show{display:flex}
+.dialog{width:min(100%,490px);background:#111a30;border:1px solid #36c8ff88;border-radius:19px;padding:21px;box-shadow:0 20px 70px #0009}
+.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.dialog h2{margin:0;color:var(--blue);font-size:23px}
+.close{border:0;background:#263653;color:white;border-radius:9px;width:38px;height:38px;font-size:22px;cursor:pointer}
+label{display:block;margin:14px 0 7px;font-size:14px;font-weight:700}
+input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0b1223;color:white;font:inherit}
+textarea{min-height:78px;resize:vertical}.dialog .submit{width:100%;margin-top:15px}
+#result{display:none;margin-top:14px;padding:13px;border:1px solid #36c8ff66;border-radius:10px;background:#0a1426;white-space:pre-wrap;line-height:1.5;font-size:14px}
+.notice{font-size:12px;color:var(--muted);line-height:1.5}
+@media(max-width:560px){.nav{flex-wrap:wrap}.nav nav{width:100%;justify-content:space-between}.hero{padding:37px 19px}.hero:after{right:15px;font-size:70px}.item-top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="logo">BLOX <span>KING</span> 👑</div>
+  <nav><a href="#caythue">Cày thuê</a><a href="#traivinhvien">Trái vĩnh viễn</a><a href="#lienhe">Liên hệ</a></nav>
+</div></header>
+<main>
+<section class="hero">
+  <div class="tag">BLOX FRUITS • SERVICE SHOP</div>
+  <h1>BLOX <span>KING</span><br>CÀY THUÊ & TRÁI VĨNH VIỄN</h1>
+  <p>Chọn dịch vụ hoặc trái vĩnh viễn, nhấn Đặt ngay và điền thông tin để tạo đơn gửi shop xác nhận.</p>
+  <a class="btn" href="#caythue">XEM DỊCH VỤ</a>
+  <a class="btn alt" href="#traivinhvien">MUA TRÁI VĨNH VIỄN</a>
+</section>
+
+<section class="section" id="caythue">
+  <div class="section-head"><h2>🔥 Dịch vụ cày thuê</h2><p>Mỗi dịch vụ có nút đặt hàng riêng.</p></div>
+  <div class="grid" id="serviceGrid"></div>
+</section>
+
+<section class="section" id="traivinhvien">
+  <div class="section-head"><h2>🍇 Mua trái vĩnh viễn</h2><p>Chọn trái muốn mua. Giá sẽ được shop xác nhận trước khi giao dịch.</p></div>
+  <div class="grid" id="fruitGrid"></div>
+</section>
+
+<section class="section contact" id="lienhe">
+  <h2>📩 Liên hệ BLOX KING</h2>
+  <p>Sau khi tạo đơn, nhấn nút sao chép đơn hàng rồi gửi cho shop qua Zalo trong tiểu sử hoặc inbox TikTok.</p>
+  <p class="small">Trang này tạo nội dung đơn ngay trên thiết bị; chưa tự gửi đơn về máy chủ. Không cung cấp mật khẩu, mã OTP hoặc mã khôi phục tài khoản.</p>
+</section>
+</main>
+<footer>© 2026 BLOX KING • Trang dịch vụ do người hâm mộ tạo, không liên kết chính thức với Roblox.</footer>
+
+<div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="dialog">
+    <div class="dialog-head"><h2 id="modalTitle">ĐẶT DỊCH VỤ</h2><button class="close" type="button" onclick="closeOrder()" aria-label="Đóng">×</button></div>
+    <form id="orderForm">
+      <label for="orderItem">Sản phẩm / dịch vụ</label>
+      <select id="orderItem" required></select>
+      <label for="roblox">Tên Roblox (username)</label>
+      <input id="roblox" maxlength="30" placeholder="Nhập username Roblox" required>
+      <label for="contact">Thông tin liên hệ</label>
+      <input id="contact" maxlength="80" placeholder="TikTok hoặc Zalo của bạn" required>
+      <label for="quantity">Số lượng (nếu mua trái)</label>
+      <input id="quantity" type="number" min="1" max="99" value="1" required>
+      <label for="note">Ghi chú thêm (không bắt buộc)</label>
+      <textarea id="note" maxlength="300" placeholder="Yêu cầu hoặc thời gian mong muốn..."></textarea>
+      <p class="notice">Không nhập mật khẩu, mã OTP hoặc mã khôi phục tài khoản. Shop sẽ xác nhận giá và cách giao dịch với bạn.</p>
+      <button class="btn submit" type="submit">TẠO ĐƠN HÀNG</button>
+    </form>
+    <div id="result"></div>
+    <button class="btn alt" id="copyBtn" type="button" style="display:none;width:100%;margin-top:12px" onclick="copyOrder()">SAO CHÉP ĐƠN HÀNG</button>
+  </div>
+</div>
+
+<script>
+const serviceGroups = [
+ {title:"⚔️ Cày cấp & haki",items:[
+  ["Max level","50.000đ"],["Haki quan sát","50.000đ"],["Up V4 full gear","60.000đ"]
+ ]},
+ {title:"🔥 Thông thạo & raid",items:[
+  ["Max thông thạo tất cả võ","150.000đ"],["Raid trái full chiêu","10.000đ"]
+ ]},
+ {title:"💰 Cày Beli",items:[
+  ["5M Beli","10.000đ"],["10M Beli","15.000đ"],["20M Beli","25.000đ"],["50M Beli","60.000đ"]
+ ]},
+ {title:"🗡️ Kiếm & combo",items:[
+  ["Yama + Tushita","35.000đ"],["Combo: level 1 đến max + CDK + Skull Guitar + Godhuman + V4 (1 gear)","90.000đ"]
+ ]}
+];
+const permanentFruits = ["Spirit vĩnh viễn","Mochi (Dough) vĩnh viễn","Dragon vĩnh viễn","Kitsune vĩnh viễn"];
+const allItems = [];
+const serviceGrid = document.getElementById("serviceGrid");
+serviceGroups.forEach(group=>{
+ const card=document.createElement("article");card.className="card";
+ const heading=document.createElement("h3");heading.textContent=group.title;card.appendChild(heading);
+ group.items.forEach(([name,price])=>{
+  allItems.push({name,price,type:"Cày thuê"});
+  const row=document.createElement("div");row.className="item";
+  row.innerHTML=`<div class="item-top"><span class="item-name"></span><b class="price"></b></div><button class="btn" type="button">ĐẶT NGAY</button>`;
+  row.querySelector(".item-name").textContent=name;row.querySelector(".price").textContent=price;
+  row.querySelector("button").addEventListener("click",()=>openOrder(name));
+  card.appendChild(row);
+ });
+ serviceGrid.appendChild(card);
+});
+const fruitGrid=document.getElementById("fruitGrid");
+const fruitCard=document.createElement("article");fruitCard.className="card fruit-card";
+const fruitTitle=document.createElement("h3");fruitTitle.textContent="🍇 Trái vĩnh viễn";fruitCard.appendChild(fruitTitle);
+permanentFruits.forEach(name=>{
+ allItems.push({name,price:"Liên hệ báo giá",type:"Trái vĩnh viễn"});
+ const row=document.createElement("div");row.className="item";
+ row.innerHTML=`<div class="item-top"><span class="item-name"></span><b class="price">Báo giá</b></div><button class="btn" type="button">ĐẶT NGAY</button>`;
+ row.querySelector(".item-name").textContent=name;
+ row.querySelector("button").addEventListener("click",()=>openOrder(name));
+ fruitCard.appendChild(row);
+});
+fruitGrid.appendChild(fruitCard);
+
+const modal=document.getElementById("orderModal");
+const selectItem=document.getElementById("orderItem");
+const result=document.getElementById("result");
+let generatedOrder="";
+allItems.forEach(item=>{
+ const option=document.createElement("option");
+ option.value=item.name;option.textContent=`${item.name} — ${item.price}`;
+ selectItem.appendChild(option);
+});
+function openOrder(name){
+ document.getElementById("orderForm").reset();
+ selectItem.value=name;
+ document.getElementById("quantity").value=1;
+ result.style.display="none";result.textContent="";
+ document.getElementById("copyBtn").style.display="none";
+ modal.classList.add("show");
+}
+function closeOrder(){modal.classList.remove("show")}
+modal.addEventListener("click",e=>{if(e.target===modal)closeOrder()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeOrder()});
+document.getElementById("orderForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const chosen=allItems.find(x=>x.name===selectItem.value);
+ const username=document.getElementById("roblox").value.trim();
+ const contact=document.getElementById("contact").value.trim();
+ const quantity=document.getElementById("quantity").value;
+ const note=document.getElementById("note").value.trim();
+ if(!chosen||!username||!contact||Number(quantity)<1)return;
+ generatedOrder=[
+  "ĐƠN ĐẶT HÀNG — BLOX KING",
+  "Loại: "+chosen.type,
+  "Sản phẩm: "+chosen.name,
+  "Giá tham khảo: "+chosen.price,
+  "Số lượng: "+quantity,
+  "Username Roblox: "+username,
+  "Liên hệ: "+contact,
+  "Ghi chú: "+(note||"Không có"),
+  "Vui lòng xác nhận giá và đơn hàng."
+ ].join("\n");
+ result.textContent=generatedOrder;
+ result.style.display="block";
+ document.getElementById("copyBtn").style.display="block";
+});
+async function copyOrder(){
+ if(!generatedOrder)return;
+ try{await navigator.clipboard.writeText(generatedOrder);document.getElementById("copyBtn").textContent="ĐÃ SAO CHÉP ✓";}
+ catch(err){
+  const area=document.createElement("textarea");area.value=generatedOrder;document.body.appendChild(area);area.select();
+  const ok=document.execCommand("copy");area.remove();
+  document.getElementById("copyBtn").textContent=ok?"ĐÃ SAO CHÉP ✓":"Hãy chọn và sao chép nội dung đơn";
+ }
+}
+</script>
+</body>
+</html>
